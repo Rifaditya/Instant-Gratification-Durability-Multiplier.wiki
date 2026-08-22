@@ -1,4 +1,4 @@
-# Version Compatibility & Lifecycle Matrix
+﻿# Version Compatibility & Lifecycle Matrix
 
 | Specification | Minecraft 26.2 Anchor | Minecraft 26.1.2 Anchor |
 | :--- | :--- | :--- |
@@ -12,7 +12,7 @@
 | **Cloth Config Dependency** | `26.1.154` (Optional) | `26.1.154` (Optional) |
 | **ModMenu Dependency** | `18.0.0-beta.1` (Optional) | `18.0.0-beta.1` (Optional) |
 | **ModVersionGuard Protection** | ✅ Active (`EntityTypes` Class Check) | Standard Runtime |
-| **Dedicated Wiki Hub** | [[👉 Open MC 26.2 Hub|26.2-Home]] | [[👉 Open MC 26.1.2 Hub|26.1.2-Home]] |
+| **Dedicated Wiki Hub** | [[👉 Open MC 26.2 Hub\|26.2-Home]] | [[👉 Open MC 26.1.2 Hub\|26.1.2-Home]] |
 
 ---
 

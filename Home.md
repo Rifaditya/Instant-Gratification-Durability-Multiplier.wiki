@@ -1,4 +1,4 @@
-# Durability Multiplier Wiki
+﻿# Durability Multiplier Wiki
 
 Welcome to the official technical and gameplay documentation for **Durability Multiplier** (Instant Gratification Collection), engineered by **Dasik (Rifaditya)**.
 
@@ -12,8 +12,8 @@ Durability Multiplier is engineered across dedicated Minecraft release anchors. 
 
 | Minecraft Version | Release Era | Supported Build | Java Level | Loom Toolchain | Wiki Entry |
 | :--- | :--- | :--- | :---: | :---: | :--- |
-| **Minecraft 26.2** | Modern Sovereign Era | `1.2.2+26.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.2 Wiki|26.2-Home]] |
-| **Minecraft 26.1.2** | Modern Sovereign Era | `1.1.9+26.1.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.1.2 Wiki|26.1.2-Home]] |
+| **Minecraft 26.2** | Modern Sovereign Era | `1.2.2+26.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.2 Wiki\|26.2-Home]] |
+| **Minecraft 26.1.2** | Modern Sovereign Era | `1.1.9+26.1.2` | Java 25 | Loom 1.15.2 | [[👉 Enter MC 26.1.2 Wiki\|26.1.2-Home]] |
 
 ---
 
